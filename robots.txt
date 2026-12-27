@@ -1,6 +1,6 @@
 User-agent: *
-Disallow: /css/
-Disallow: /js/
+Disallow: /style.css
+Disallow: /script.js
 Allow: /
 
-Sitemap: https://tioha482.github.io/laba8/sitemap.xml
+Sitemap: https://tioha482.github.io/lab_8/sitemap.xml
